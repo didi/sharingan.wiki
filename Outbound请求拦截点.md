@@ -10,4 +10,4 @@ func Connect(fd int, sa Sockaddr) (err error) {
 	return connect(fd, ptr, n)
 }
 ```
-实现上面修改的正是 [sharingan/replayer](../../replayer) 包，基于开源 [gomonkey](https://github.com/agiledragon/gomonkey) 库mock syscall.Connect 方法，解决了回放的第一个问题。
+实现上面修改的正是 [sharingan/replayer](https://github.com/didichuxing/sharingan/tree/master/replayer) 包，基于开源 [gomonkey](https://github.com/agiledragon/gomonkey) 库mock syscall.Connect 方法，解决了回放的第一个问题。
