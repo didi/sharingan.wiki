@@ -13,7 +13,7 @@ Mock Server有个非常重要的工作，就是匹配Outbound请求，这直接�
 
 下面简化下匹配算法核心步骤：
 
-![replay-match](https://github.com/didichuxing/sharingan/raw/master/doc/wiki/images/replay_match.png)
+![replay-match](http://img-hxy021.didistatic.com/static/sharingan/replay_match.png)
 
 a) 匹配当前请求时，若上一次匹配成功，则从上一次匹配成功的请求（lastMatchedIndex）的下一个请求开始匹配，否则就从第一个请求开始匹配；
 
